@@ -1,0 +1,852 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#350d24">
+
+<title>LSSTI | Our 2026 Memories - Welcome 2027</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --maroon: #54152e;
+    --dark: #250817;
+    --gold: #c6a15b;
+    --light-gold: #f2dca5;
+    --cream: #f7f1e7;
+    --white: #fffdf8;
+    --text: #33252a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+button, a {
+    font-family: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    border-bottom: 1px solid #ffffff25;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: var(--light-gold);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    background:
+        linear-gradient(120deg, #250817ed, #54152ee8),
+        radial-gradient(circle at center, #8c4560, #250817);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 130px 20px 90px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    border: 1px solid #d9b96d30;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 50px #d9b96d08,
+        0 0 0 100px #d9b96d05;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    animation: appear 1.5s ease;
+}
+
+.school-label {
+    color: var(--light-gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 35px;
+    line-height: 2;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 10vw, 120px);
+    line-height: .95;
+    font-weight: 500;
+    letter-spacing: -4px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 620px;
+    margin: 30px auto;
+    font-size: 15px;
+    line-height: 2;
+    color: #e7d9df;
+}
+
+.year-stamp {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    padding: 15px 35px;
+    margin: 20px;
+    color: var(--light-gold);
+    transform: rotate(-4deg);
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    letter-spacing: 5px;
+}
+
+.year-stamp small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn {
+    padding: 15px 28px;
+    text-decoration: none;
+    background: var(--gold);
+    color: #2b1420;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid var(--gold);
+    transition: .3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+}
+
+/* DECORATION */
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--gold);
+    animation: floatParticle linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatParticle {
+    0% {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+    15% { opacity: .8; }
+    85% { opacity: .8; }
+    100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* INTRO */
+
+.intro {
+    padding: 110px 8%;
+    text-align: center;
+}
+
+.overline {
+    color: var(--maroon);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.intro h2,
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 65px);
+    font-weight: 500;
+    margin: 20px 0;
+    color: var(--maroon);
+}
+
+.intro p {
+    max-width: 700px;
+    margin: auto;
+    color: #74666b;
+    line-height: 2;
+    font-size: 15px;
+}
+
+/* PHOTO GALLERY */
+
+.memories {
+    padding: 90px 7%;
+    background: #eee6da;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading p {
+    color: #796a6c;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.gallery {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px 12px 20px;
+    box-shadow: 0 12px 35px #44202b12;
+    cursor: pointer;
+    transition: .4s ease;
+    animation: appear .8s ease both;
+}
+
+.photo-card:nth-child(even) {
+    transform: translateY(18px);
+}
+
+.photo-card:hover {
+    transform: translateY(-8px) rotate(0deg);
+    box-shadow: 0 25px 45px #44202b25;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    background: #e2d3c0;
+}
+
+.photo-caption {
+    text-align: center;
+    padding: 18px 5px 0;
+}
+
+.photo-caption h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--maroon);
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.photo-caption p {
+    margin-top: 7px;
+    font-size: 11px;
+    color: #99888c;
+    letter-spacing: 1px;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background: #10050deF;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 82vh;
+    object-fit: contain;
+    border: 5px solid white;
+    box-shadow: 0 20px 70px #0008;
+}
+
+.close-lightbox {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* MESSAGE */
+
+.message-section {
+    padding: 110px 8%;
+    background: var(--dark);
+    color: white;
+    text-align: center;
+}
+
+.message-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 60px 35px;
+    border: 1px solid #c6a15b70;
+    background: #ffffff08;
+}
+
+.message-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 500;
+    color: var(--light-gold);
+    margin: 25px 0;
+}
+
+.message-box p {
+    font-size: 15px;
+    line-height: 2.2;
+    color: #e4d9dd;
+    margin: 20px 0;
+}
+
+.message-signature {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-style: italic;
+    margin-top: 35px;
+}
+
+/* NEW YEAR ENDING */
+
+.ending {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    background:
+        radial-gradient(circle at center, #77314a, transparent 65%),
+        #250817;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.ending h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(50px, 11vw, 115px);
+    font-weight: 500;
+    line-height: 1;
+    color: var(--light-gold);
+}
+
+.ending p {
+    margin-top: 30px;
+    letter-spacing: 3px;
+    line-height: 2;
+    font-size: 12px;
+}
+
+.ending .heart {
+    font-size: 40px;
+    margin-top: 35px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* FOOTER */
+
+footer {
+    background: #17050f;
+    color: #cbb9c0;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .photo-card img {
+        height: 210px;
+    }
+
+    .photo-card:nth-child(even) {
+        transform: none;
+    }
+
+    .navbar {
+        padding: 20px;
+    }
+}
+
+@media(max-width: 500px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 270px;
+    }
+
+    .intro, .memories {
+        padding: 70px 20px;
+    }
+
+    .message-box {
+        padding: 40px 20px;
+    }
+
+    .navbar a {
+        font-size: 9px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+    <div class="logo">LSSTI ✦</div>
+    <a href="#memories">Our Memories ↓</a>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="school-label">
+            LANAO SCHOOL OF SCIENCE AND TECHNOLOGY, INC.<br>
+            MARANDING, LALA, LANAO DEL NORTE
+        </div>
+
+        <h1>
+            THE YEAR<br>
+            <span>WE SHARED.</span>
+        </h1>
+
+        <p class="hero-description">
+            A collection of people, places, laughter, teamwork,
+            and unforgettable moments that made 2026 special.
+        </p>
+
+        <div class="year-stamp">
+            2026
+            <small>IN REVIEW</small>
+        </div>
+
+        <div class="hero-buttons">
+            <a href="#memories" class="btn">Explore Our Memories</a>
+            <a href="#message" class="btn btn-outline">A Message For You</a>
+        </div>
+
+    </div>
+
+</header>
+
+<!-- INTRODUCTION -->
+
+<section class="intro">
+
+    <div class="overline">To Our Wonderful LSSTI Family</div>
+
+    <h2>Every Moment Tells a Story.</h2>
+
+    <p>
+        Behind every successful year are people who work together,
+        support one another, share laughter, overcome challenges,
+        and create memories worth keeping.
+
+        This little yearbook is dedicated to everyone who made
+        our 2026 journey meaningful.
+    </p>
+
+</section>
+
+<!-- MEMORIES GALLERY -->
+
+<section class="memories" id="memories">
+
+    <div class="section-heading">
+
+        <div class="overline">Our 2026 Collection</div>
+
+        <h2 class="section-title">
+            Memories That Last Forever.
+        </h2>
+
+        <p>
+            Six photographs. Countless stories.
+            One beautiful LSSTI family.
+        </p>
+
+    </div>
+
+    <div class="gallery">
+
+        <!-- PHOTO 1 -->
+
+        <article class="photo-card" onclick="openPhoto(0)">
+            <img
+                src="28d174cf-12ba-49ab-a120-98dbd5225e2b.jpg"
+                alt="LSSTI Memory 1"
+            >
+            <div class="photo-caption">
+                <h3>Moments Together</h3>
+                <p>MEMORIES · 2026</p>
+            </div>
+        </article>
+
+        <!-- PHOTO 2 -->
+
+        <article class="photo-card" onclick="openPhoto(1)">
+            <img
+                src="4a1f19e0-a55b-4219-a797-9ed6216589db.jpg"
+                alt="LSSTI Memory 2"
+            >
+            <div class="photo-caption">
+                <h3>Shared Happiness</h3>
+                <p>FRIENDSHIP · 2026</p>
+            </div>
+        </article>
+
+        <!-- PHOTO 3 -->
+
+        <article class="photo-card" onclick="openPhoto(2)">
+            <img
+                src="98fa3443-cc4f-4081-bd43-c6d49b3e344c.jpg"
+                alt="LSSTI Memory 3"
+            >
+            <div class="photo-caption">
+                <h3>Beautiful Memories</h3>
+                <p>TOGETHER · 2026</p>
+            </div>
+        </article>
+
+        <!-- PHOTO 4 -->
+
+        <article class="photo-card" onclick="openPhoto(3)">
+            <img
+                src="c8556eb2-4f54-418e-a42a-18fd4090a994.jpg"
+                alt="LSSTI Memory 4"
+            >
+            <div class="photo-caption">
+                <h3>Moments to Remember</h3>
+                <p>CELEBRATION · 2026</p>
+            </div>
+        </article>
+
+        <!-- PHOTO 5 -->
+
+        <article class="photo-card" onclick="openPhoto(4)">
+            <img
+                src="c8cb7d16-107c-48e5-bf14-e9403e92f717.jpg"
+                alt="LSSTI Memory 5"
+            >
+            <div class="photo-caption">
+                <h3>Our Little Stories</h3>
+                <p>TOGETHERNESS · 2026</p>
+            </div>
+        </article>
+
+        <!-- PHOTO 6 -->
+
+        <article class="photo-card" onclick="openPhoto(5)">
+            <img
+                src="f22f7e0e-efae-4bf6-9151-26ef2f344239%20(1).jpg"
+                alt="LSSTI Memory 6"
+            >
+            <div class="photo-caption">
+                <h3>One Amazing Year</h3>
+                <p>LSSTI FAMILY · 2026</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- PHOTO VIEWER -->
+
+<div class="lightbox" id="lightbox" onclick="closePhoto()">
+
+    <button class="close-lightbox"
+        aria-label="Close photo viewer"
+        onclick="event.stopPropagation();closePhoto()">
+        &times;
+    </button>
+
+    <img id="lightboxImage" src="" alt="Enlarged LSSTI memory">
+
+</div>
+
+<!-- APPRECIATION MESSAGE -->
+
+<section class="message-section" id="message">
+
+    <div class="message-box">
+
+        <div class="overline" style="color:#d8b86b">
+            A Special Message
+        </div>
+
+        <h2>To Our Amazing LSSTI Family</h2>
+
+        <p>
+            As we say goodbye to 2026, we take a moment to appreciate
+            the people who made this year meaningful.
+        </p>
+
+        <p>
+            To our dear teachers, coworkers, staff, and friends:
+            thank you for the dedication, patience, kindness,
+            teamwork, and laughter you shared throughout the year.
+        </p>
+
+        <p>
+            Every little contribution, every helping hand,
+            every shared smile, and every challenge we faced
+            together became part of a story worth remembering.
+        </p>
+
+        <p>
+            May the coming year bring us better opportunities,
+            stronger friendships, good health, happiness,
+            and countless reasons to celebrate.
+        </p>
+
+        <div class="message-signature">
+            With love and appreciation,<br>
+            Your LSSTI Family ❤️
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEW YEAR ENDING -->
+
+<section class="ending">
+
+    <div class="overline" style="color:#d8b86b">
+        A New Chapter Begins
+    </div>
+
+    <h2>
+        HELLO<br>
+        2027!
+    </h2>
+
+    <p>
+        NEW YEAR. NEW DREAMS. NEW MEMORIES.<br>
+        ONE LSSTI FAMILY.
+    </p>
+
+    <div class="heart">❤️</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    LANAO SCHOOL OF SCIENCE AND TECHNOLOGY, INC.<br>
+
+    MARANDING, LALA, LANAO DEL NORTE<br><br>
+
+    HAPPY NEW YEAR 2027 ✦<br>
+
+    <span style="color:#c6a15b">
+        Celebrating the memories. Embracing the future.
+    </span>
+
+</footer>
+
+<script>
+
+/* FLOATING GOLD PARTICLES */
+
+for (let i = 0; i < 45; i++) {
+
+    const particle = document.createElement("div");
+
+    particle.className = "particle";
+
+    particle.style.left = Math.random() * 100 + "%";
+
+    particle.style.animationDuration =
+        (4 + Math.random() * 8) + "s";
+
+    particle.style.animationDelay =
+        (-Math.random() * 10) + "s";
+
+    particle.style.opacity = Math.random();
+
+    document.querySelector(".hero").appendChild(particle);
+}
+
+
+/* PHOTO LIGHTBOX */
+
+const photos = [
+    "28d174cf-12ba-49ab-a120-98dbd5225e2b.jpg",
+    "4a1f19e0-a55b-4219-a797-9ed6216589db.jpg",
+    "98fa3443-cc4f-4081-bd43-c6d49b3e344c.jpg",
+    "c8556eb2-4f54-418e-a42a-18fd4090a994.jpg",
+    "c8cb7d16-107c-48e5-bf14-e9403e92f717.jpg",
+    "f22f7e0e-efae-4bf6-9151-26ef2f344239%20(1).jpg"
+];
+
+function openPhoto(index) {
+
+    const lightbox = document.getElementById("lightbox");
+
+    const image = document.getElementById("lightboxImage");
+
+    image.src = photos[index];
+
+    lightbox.classList.add("active");
+
+    document.body.style.overflow = "hidden";
+
+}
+
+function closePhoto() {
+
+    document.getElementById("lightbox").classList.remove("active");
+
+    document.body.style.overflow = "";
+
+}
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closePhoto();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
